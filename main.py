@@ -1,3 +1,7 @@
+"""Write the fixed AI-agent commit joke about a 214-file "small refactor".
+Emit one newline-terminated UTF-8 entry.txt in /output or MAKEFUN_OUTPUT_DIR.
+"""
+
 import os
 
 
